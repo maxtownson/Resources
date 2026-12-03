@@ -16,6 +16,7 @@
 |---|---|
 | [LeetCode Blind75](https://leetcode.com/studyplan/leetcode-75/)  | Beginner LeetCode questions for coding interviews or online assessments. Blind 75 is a good way to get started and covers a variety of topics. |
 | [NeetCode](https://neetcode.io/)  | Another LeetCode prep. [NeetCode YouTube](https://www.youtube.com/c/neetcode) explaining variety of problems and topics. |
+| [EverythingQuant](https://everythingquant.com/) | Practice for quant online assessments, including an Optiver-style [Beat the Odds simulator](https://everythingquant.com/online-assessments/optiver-probability-tool/). Also offers firm guides covering recruiting programs and firm-specific interview questions. |
 | [QuantGuide](https://www.quantguide.io/)  | Practicing quant interview questions. Similar to LeetCode. |
 | [ZetaMac](https://arithmetic.zetamac.com/) | Fast paced arithmetic drills. Firms like Optiver has this as part of their interview process. |
 | [QuantSprint](https://quantsprint.com/) | Timed mental math drills for quant online assessments, including an Optiver-style 80 in 8 simulator with penalty scoring and formats modeled on other firms’ tests. |
